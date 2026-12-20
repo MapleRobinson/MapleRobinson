@@ -1,16 +1,19 @@
-## Hi there 👋
+# Hi all, I'm MapleRobinson
 
-<!--
-**MapleRobinson/MapleRobinson** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Embedded systems developer · Diving into Perl
 
-Here are some ideas to get you started:
+> Hello — Platform engineer | Kotlin | native Catalan, fluent Mandarin | sci-fi novels
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**What do you do?**
+I'm a embedded systems developer. Terminal dweller. Based in Bilbao Spain.
+
+**What are you working on right now?**
+Learning Dart and SQL; Building a self-hosted dashboard; Exploring side projects.
+
+**What do you work with?**
+SQL & PostgreSQL, JavaScript & React, Kotlin & Android, Rust, PHP, C, Python & SQL.
+
+**What are you interested in?**
+Mostly Python, type systems and CLI design.
+
+_Cheers!_
